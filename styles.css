@@ -429,6 +429,10 @@ body {
   box-shadow: 0 8px 20px rgba(37, 211, 102, 0.4);
 }
 
+.menu-toggle {
+  display: none;
+}
+
 @media (max-width: 860px) {
   .hero,
   .split,
@@ -472,8 +476,4 @@ body {
   .pricing {
     margin-top: 0;
   }
-}
-
-.menu-toggle {
-  display: none;
 }
