@@ -10,3 +10,11 @@ if (newsForm) {
     newsForm.reset();
   });
 }
+const menuBtn = document.querySelector(".js-menu-toggle");
+const navMenu = document.querySelector(".nav");
+
+if (menuBtn && navMenu) {
+  menuBtn.addEventListener("click", () => {
+    navMenu.classList.toggle("nav--open");
+  });
+}
