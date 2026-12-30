@@ -3,360 +3,191 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>
-      Vértice Studio — Agência Full-Service de Marketing & Performance
-    </title>
-    <meta
-      name="description"
-      content="Redes sociais, tráfego pago (Ads), edição de vídeo e motion, branding, SEO, CRO e automações."
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
+    <title>KM Marketing — Descubra o poder do Marketing</title>
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
-    <header class="topbar">
-      <div class="container topbar__inner">
-        <a href="#" class="logo">Vértice<span>.</span></a>
-        <nav class="nav" aria-label="Navegação principal">
-          <a href="#servicos">Serviços</a>
-          <a href="#processo">Processo</a>
-          <a href="#modelos">Modelos</a>
-          <a href="#faq">FAQ</a>
+    <header class="header">
+      <div class="container topbar">
+        <a href="index.html" class="logo">KM</a>
+        <nav class="nav">
+          <a href="index.html" class="active">Início</a>
+          <a href="sobre.html">Sobre Nós</a>
+          <a href="servicos.html">Serviços</a>
+          <a href="pacotes.html">Pacotes</a>
         </nav>
-        <a href="#briefing" class="btn btn--primary btn--sm"
-          >Solicitar proposta</a
-        >
+        <a href="pacotes.html" class="btn btn--orange">Orçamento</a>
+      </div>
+      <div class="container hero">
+        <div>
+          <h1>Descubra o poder do Marketing</h1>
+          <p>
+            Sua agência completa de redes sociais, tráfego pago, edição de vídeo
+            e criação de sites para acelerar suas vendas.
+          </p>
+          <a href="pacotes.html" class="btn btn--white">Ver Pacotes</a>
+        </div>
+        <div class="hero__box">
+          <strong>+360°</strong>
+          <span>Estratégia, criativos e performance no mesmo lugar.</span>
+        </div>
       </div>
     </header>
 
-    <main>
-      <!-- HERO -->
-      <section class="hero">
-        <div class="container hero__grid">
-          <div>
-            <span class="badge">Full-Service Growth & Creative</span>
-            <h1>
-              Marca, criativos e mídia paga operando como um único motor de
-              receita.
-            </h1>
-            <p class="lead">
-              Reunimos gestão de redes sociais, anúncios de performance, edição
-              profissional, SEO, CRO e automação comercial em um squad orientado
-              a ROI.
-            </p>
-            <div class="hero__actions">
-              <a href="#briefing" class="btn btn--primary">Montar meu escopo</a>
-              <a href="#servicos" class="btn btn--ghost">Explorar serviços</a>
-            </div>
-            <dl class="metrics">
-              <div>
-                <dt>+3.4x</dt>
-                <dd>ROAS médio em contas maduras</dd>
-              </div>
-              <div>
-                <dt>48h</dt>
-                <dd>Sprint inicial de criativos</dd>
-              </div>
-              <div>
-                <dt>360°</dt>
-                <dd>Marca, mídia e retenção</dd>
-              </div>
-            </dl>
-          </div>
-          <div class="hero__card">
-            <div class="hero__card-top">
-              <span>Stack de Aquisição</span>
-              <span class="dot">Ativo</span>
-            </div>
-            <ul class="stack-list">
-              <li>
-                <strong>Social & UGC</strong
-                ><span>Calendário, roteiros e creators</span>
-              </li>
-              <li>
-                <strong>Paid Media</strong
-                ><span>Meta, Google, TikTok & LinkedIn Ads</span>
-              </li>
-              <li>
-                <strong>Edição & Motion</strong
-                ><span>Reels, VSLs, 2D/3D e key visuals</span>
-              </li>
-              <li>
-                <strong>CRO & Analytics</strong
-                ><span>Landing pages, tracking e funil</span>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </section>
+    <section class="brands">
+      <div class="container brands__inner">
+        <span>NOSSOS CLIENTES:</span>
+        <span>Orthocamp</span>
+        <span>Celaway</span>
+        <span>BD</span>
+        <span>DF</span>
+      </div>
+    </section>
 
-      <!-- SERVIÇOS -->
-      <section id="servicos" class="section">
-        <div class="container">
-          <div class="section__head">
-            <div>
-              <span class="eyebrow">Catálogo Global</span>
-              <h2>Todos os serviços de uma agência moderna</h2>
-            </div>
-            <div class="filters" role="tablist" aria-label="Filtrar serviços">
-              <button class="filter-btn is-active" data-filter="all">
-                Todos
-              </button>
-              <button class="filter-btn" data-filter="social">
-                Redes Sociais
-              </button>
-              <button class="filter-btn" data-filter="ads">
-                Anúncios (Ads)
-              </button>
-              <button class="filter-btn" data-filter="edicao">
-                Edição & Studio
-              </button>
-              <button class="filter-btn" data-filter="growth">
-                Web, SEO & Dados
-              </button>
-            </div>
-          </div>
-
-          <div id="services-grid" class="cards-grid"></div>
+    <section class="section">
+      <div class="container split">
+        <div class="split__visual">
+          <span>🎯</span>
+          <strong>Estratégia orientada a resultados</strong>
         </div>
-      </section>
-
-      <!-- PROCESSO -->
-      <section id="processo" class="section section--alt">
-        <div class="container">
-          <div class="section__head">
-            <div>
-              <span class="eyebrow">Metodologia</span>
-              <h2>Como executamos sem atrito</h2>
-            </div>
-          </div>
-          <div class="steps-grid">
-            <article class="step">
-              <span>01</span>
-              <h3>Auditoria & Diagnóstico</h3>
-              <p>
-                Levantamento de funil, pixel/server-side tracking, concorrentes
-                e gargalos de CAC.
-              </p>
-            </article>
-            <article class="step">
-              <span>02</span>
-              <h3>Arquitetura Criativa</h3>
-              <p>
-                Definição de ângulos, ganchos de retenção, matriz de testes A/B
-                e linha editorial.
-              </p>
-            </article>
-            <article class="step">
-              <span>03</span>
-              <h3>Produção & Veiculação</h3>
-              <p>
-                Lotes semanais de edição, publicação multicanal e gestão diária
-                de lances e orçamentos.
-              </p>
-            </article>
-            <article class="step">
-              <span>04</span>
-              <h3>Escala & CRO</h3>
-              <p>
-                Realocação por margem de contribuição, testes em landing pages e
-                CRM/retenção.
-              </p>
-            </article>
-          </div>
+        <div>
+          <span class="eyebrow">Diferencial</span>
+          <h2 class="section__title">Por que nos escolher?</h2>
+          <p>
+            Trabalhamos com planejamento, análise de métricas e criativos
+            pensados para atrair clientes qualificados todos os dias.
+          </p>
+          <ul class="check-list">
+            <li>Aumente suas vendas</li>
+            <li>Tenha mais visibilidade</li>
+            <li>Ganhe tempo</li>
+          </ul>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <!-- MODELOS DE ATUAÇÃO -->
-      <section id="modelos" class="section">
-        <div class="container">
-          <div class="section__head">
-            <div>
-              <span class="eyebrow">Engajamento</span>
-              <h2>Formatos de contratação</h2>
-            </div>
-          </div>
-          <div class="pricing-grid">
-            <article class="price-card">
-              <h3>Squad Essencial</h3>
-              <p>Ideal para marcas em validação de canal.</p>
-              <ul>
-                <li>Gestão de 2 redes sociais + calendário</li>
-                <li>Pacote mensal de edição (curtos + estáticos)</li>
-                <li>Gestão de 1 plataforma de Ads</li>
-                <li>Relatório quinzenal de KPIs</li>
-              </ul>
-              <a
-                href="#briefing"
-                class="btn btn--ghost"
-                data-plan="Squad Essencial"
-                >Selecionar</a
-              >
-            </article>
-            <article class="price-card price-card--featured">
-              <span class="tag">Mais escolhido</span>
-              <h3>Growth Full-Service</h3>
-              <p>Operação integrada de aquisição e marca.</p>
-              <ul>
-                <li>Redes sociais, UGC briefing & community</li>
-                <li>Meta + Google Ads + remarketing</li>
-                <li>Edição de vídeo, motion e VSLs sob demanda</li>
-                <li>CRO, testes de LP e dashboard ao vivo</li>
-              </ul>
-              <a
-                href="#briefing"
-                class="btn btn--primary"
-                data-plan="Growth Full-Service"
-                >Selecionar</a
-              >
-            </article>
-            <article class="price-card">
-              <h3>Enterprise / Sob Medida</h3>
-              <p>Multi-marca, lançamentos ou expansão global.</p>
-              <ul>
-                <li>Squad dedicado + creative strategist</li>
-                <li>TikTok, LinkedIn, YouTube & Programmatic</li>
-                <li>Tracking avançado, BI e automações CRM</li>
-                <li>SLA de produção e governança de marca</li>
-              </ul>
-              <a href="#briefing" class="btn btn--ghost" data-plan="Enterprise"
-                >Selecionar</a
-              >
-            </article>
-          </div>
+    <section class="section section--soft">
+      <div class="container split split--reverse">
+        <div class="split__visual">
+          <span>📱</span>
+          <strong>Gestão completa de redes</strong>
         </div>
-      </section>
+        <div>
+          <span class="eyebrow">Redes Sociais</span>
+          <h2 class="section__title">
+            Por que preciso de alguém para cuidar das redes sociais?
+          </h2>
+          <p>
+            Uma presença profissional gera confiança, mantém sua marca lembrada
+            e transforma seguidores em oportunidades reais de negócio.
+          </p>
+        </div>
+      </div>
+    </section>
 
-      <!-- FAQ -->
-      <section id="faq" class="section section--alt">
-        <div class="container faq">
-          <div class="section__head">
-            <div>
-              <span class="eyebrow">Dúvidas rápidas</span>
-              <h2>Perguntas frequentes</h2>
-            </div>
-          </div>
-          <div class="faq__list">
-            <details open>
-              <summary>
-                Posso contratar apenas edição ou apenas tráfego pago?
-              </summary>
-              <p>
-                Sim. Os módulos podem operar de forma independente ou integrados
-                no mesmo funil.
-              </p>
-            </details>
-            <details>
-              <summary>
-                Como funciona a propriedade intelectual dos criativos e contas?
-              </summary>
-              <p>
-                Contas de anúncios, domínios, pixels e arquivos finais ficam
-                sempre no nome e posse do cliente.
-              </p>
-            </details>
-            <details>
-              <summary>
-                Vocês trabalham com e-commerce, infoprodutos, SaaS e B2B?
-              </summary>
-              <p>
-                Sim. Adaptamos KPIs (ROAS, CAC payback, SQL, pipeline) ao modelo
-                de receita de cada operação.
-              </p>
-            </details>
-          </div>
+    <section class="section">
+      <div class="container">
+        <div class="grid-3">
+          <article class="card">
+            <div class="card__icon">★</div>
+            <h3>Soluções</h3>
+            <p>Estratégias sob medida para o momento da sua empresa.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">◎</div>
+            <h3>Estratégia</h3>
+            <p>Planejamento mensal de conteúdo e campanhas pagas.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">▤</div>
+            <h3>Métricas</h3>
+            <p>Acompanhamento claro de alcance, leads e retorno.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">⚡</div>
+            <h3>Leads</h3>
+            <p>Foco em gerar contatos qualificados no WhatsApp e site.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">♥</div>
+            <h3>Cliente</h3>
+            <p>Atendimento próximo, transparente e sem complicação.</p>
+          </article>
+          <article class="card">
+            <div class="card__icon">✎</div>
+            <h3>Conteúdo</h3>
+            <p>Design, copy e edição de vídeo com identidade visual forte.</p>
+          </article>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <!-- BRIEFING -->
-      <section id="briefing" class="section">
-        <div class="container briefing">
-          <div>
-            <span class="eyebrow">Próximo passo</span>
-            <h2>Receba um plano técnico em 24h</h2>
-            <p class="lead">
-              Preencha os dados básicos para gerar um resumo estruturado do seu
-              projeto.
-            </p>
-          </div>
-          <form id="briefing-form" class="form">
-            <div class="form__row">
-              <label>
-                Seu nome
-                <input
-                  type="text"
-                  name="nome"
-                  required
-                  placeholder="Ex.: Ana Souza"
-                />
-              </label>
-              <label>
-                E-mail ou WhatsApp
-                <input
-                  type="text"
-                  name="contato"
-                  required
-                  placeholder="ana@empresa.com"
-                />
-              </label>
-            </div>
-            <div class="form__row">
-              <label>
-                Modelo de interesse
-                <select name="plano" id="plano-select">
-                  <option value="Squad Essencial">Squad Essencial</option>
-                  <option value="Growth Full-Service" selected>
-                    Growth Full-Service
-                  </option>
-                  <option value="Enterprise">Enterprise</option>
-                </select>
-              </label>
-              <label>
-                Verba mensal estimada de mídia
-                <select name="verba">
-                  <option value="Até R$ 10 mil">Até R$ 10 mil</option>
-                  <option value="R$ 10 mil – R$ 50 mil">
-                    R$ 10 mil – R$ 50 mil
-                  </option>
-                  <option value="R$ 50 mil – R$ 200 mil">
-                    R$ 50 mil – R$ 200 mil
-                  </option>
-                  <option value="R$ 200 mil+">R$ 200 mil+</option>
-                </select>
-              </label>
-            </div>
-            <label>
-              Objetivo principal
-              <textarea
-                name="objetivo"
-                rows="3"
-                placeholder="Ex.: escalar vendas no e-commerce, lançar produto, reduzir CPL..."
-              ></textarea>
-            </label>
-            <button type="submit" class="btn btn--primary">
-              Gerar resumo do briefing
-            </button>
-            <div id="briefing-output" class="output" hidden></div>
-          </form>
+    <section class="section section--dark">
+      <div class="container">
+        <span class="eyebrow">Vamos crescer juntos</span>
+        <h2 class="section__title">
+          O que falta para fecharmos essa parceria?
+        </h2>
+        <p style="max-width: 60ch; color: rgba(255, 255, 255, 0.8)">
+          Escolha um pacote pronto ou solicite um plano personalizado para a
+          realidade da sua empresa.
+        </p>
+        <a href="pacotes.html" class="btn btn--orange" style="margin-top: 12px"
+          >Falar com Especialista</a
+        >
+        <div class="metrics">
+          <div><strong>100+</strong><span>Clientes</span></div>
+          <div><strong>33+</strong><span>Empresas ativas</span></div>
+          <div><strong>2000+</strong><span>Campanhas</span></div>
+          <div><strong>15+</strong><span>Especialistas</span></div>
         </div>
-      </section>
-    </main>
+      </div>
+    </section>
 
     <footer class="footer">
-      <div class="container footer__inner">
+      <div class="container footer__grid">
+        <div>
+          <div class="logo" style="color: var(--blue)">KM</div>
+          <p>
+            Agência de Marketing Digital focada em posicionamento, redes sociais
+            e performance.
+          </p>
+        </div>
+        <div>
+          <h4>Suporte</h4>
+          <ul>
+            <li><a href="sobre.html">Sobre Nós</a></li>
+            <li><a href="servicos.html">Serviços</a></li>
+            <li><a href="pacotes.html">Pacotes</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Empresa</h4>
+          <ul>
+            <li><a href="index.html">Início</a></li>
+            <li><a href="servicos.html#portfolio">Portfólio</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Cadastre seu e-mail</h4>
+          <form id="newsletter-form" class="newsletter">
+            <input type="email" required placeholder="seu@email.com" />
+            <button type="submit" class="btn btn--orange">Enviar</button>
+          </form>
+        </div>
+      </div>
+      <div class="container footer__bottom">
         <span
-          >© <span id="year"></span> Vértice Studio. Todos os direitos
+          >© <span class="js-year"></span> KM Marketing. Todos os direitos
           reservados.</span
         >
-        <span>Pronto para GitHub Pages</span>
+        <span>Publicado no GitHub Pages</span>
       </div>
     </footer>
 
+    <a href="https://wa.me/5511999999999" target="_blank" class="wa-float"
+      >WhatsApp</a
+    >
     <script src="script.js"></script>
   </body>
 </html>
